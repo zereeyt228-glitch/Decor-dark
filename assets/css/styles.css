@@ -2111,27 +2111,20 @@ html.intro-pending.intro-tiles-ready .hero-tile {
    SETTEF.RU DARK AMBER THEME & HOMEPAGE HERO OVERRIDES
    ========================================================================== */
 
-/* Brand badge so dark-burgundy transparent logo reads clearly on dark header/footer */
+/* Transparent logo directly on dark textured header/footer */
 .brand-lockup__badge {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  background: rgba(246, 242, 234, 0.94);
-  border-radius: 0.75rem;
-  padding: 0.25rem 0.65rem;
-  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.35);
+  background: transparent;
+  padding: 0;
+  box-shadow: none;
 }
 
 .brand-lockup__img {
-  background: rgba(246, 242, 234, 0.94);
-  border-radius: 0.65rem;
-  padding: 0.2rem 0.45rem;
-}
-
-.brand-lockup__badge .brand-lockup__img {
   background: transparent;
-  padding: 0;
   border-radius: 0;
+  padding: 0;
 }
 
 /* Dark Intro Stage (keeps original card-stack & spread animation) */
